@@ -1,3 +1,4 @@
+```txt
 * deprecated-modules: datetime,dateutil,openerp
 * good-names:
         "_",  # odoo.tools.translate._
@@ -13,3 +14,4 @@
 
     # pre-migration.py:1: [C0103(invalid-name), ] Module name "pre-migration" doesn't conform to snake_case naming style
     # linter.config.module_naming_style += ("(pre\-|post\)(migration)\.py")
+```
