@@ -1,0 +1,1 @@
+* Add autodoc to check README files
